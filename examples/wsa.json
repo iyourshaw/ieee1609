@@ -1,0 +1,221 @@
+{
+    "version": 3,
+    "body": {
+        "changeCount": {
+            "saID": 0,
+            "contentCount": 5
+        },
+        "extensions": [
+            {
+                "extensionId": 17,
+                "value": {
+                    "RepeatRate": 5
+                }
+            },
+            {
+                "extensionId": 6,
+                "value": {
+                    "ThreeDLocation": {
+                        "latitude": {
+                            "fill": "00",
+                            "lat": 422383898
+                        },
+                        "longitude": -835541153,
+                        "elevation": 1544
+                    }
+                }
+            },
+            {
+                "extensionId": 7,
+                "value": {
+                    "AdvertiserIdentifier": "Cohda"
+                }
+            }
+        ],
+        "serviceInfos": [
+            {
+                "serviceID": {
+                    "extension": {
+                        "extension": {
+                            "extension": 2113687
+                        }
+                    }
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "53524D5F30786530303030303137"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "serviceID": {
+                    "extension": {
+                        "content": 130
+                    }
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "49464D5F307838303032"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "serviceID": {
+                    "extension": {
+                        "content": 131
+                    }
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "49464D5F307838303033"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "serviceID": {
+                    "extension": {
+                        "content": 144
+                    }
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "49464D5F307838303130"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "serviceID": {
+                    "content": 39
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "49464D5F307830303237"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "serviceID": {
+                    "extension": {
+                        "content": 16494
+                    }
+                },
+                "channelIndex": 1,
+                "chOptions": {
+                    "extensions": [
+                        {
+                            "extensionId": 8,
+                            "value": {
+                                "ProviderServiceContext": {
+                                    "fillBit": "00",
+                                    "psc": "49464D5F307862666565"
+                                }
+                            }
+                        },
+                        {
+                            "extensionId": 10,
+                            "value": {
+                                "ServicePort": 1024
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "channelInfos": [
+            {
+                "operatingClass": 17,
+                "channelNumber": 183,
+                "powerLevel": 23,
+                "dataRate": {
+                    "adaptable": "00",
+                    "dataRate": 24
+                },
+                "extensions": {
+                    "extensions": [
+                        {
+                            "extensionId": 21,
+                            "value": {
+                                "ChannelAccess80211": 0
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}
