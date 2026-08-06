@@ -4,6 +4,7 @@ Codec for IEEE 1609.3 and 1609.2
 
 1609.3: 
 * Root PDU is ShortMsgNpdu
+* WSA PDU is SrvAdvMsg
 * UPER encoded
 
 1609.2: 
@@ -42,6 +43,12 @@ jq -r '.body' ShortMsgNpdu.json > ShortMsgNpdu.hex
 xxd -r -p ShortMsgNpdu.hex ShortMsgNpdu.bin
 ```
 
+or 
+
+```bash
+jq -r '.body' tam/wsmp.json | xxd -r -p > tam/dot2data.bin
+```
+
 Decode 1609.2 via:
 ```bash
 ./converter-example -p Ieee1609Dot2Data -ioer -ojer ShortMsgData.bin > ShortMsgData.json
@@ -49,6 +56,12 @@ Decode 1609.2 via:
 or
 ```bash
 ./converter-example -p Ieee1609Dot2EncapsulatedWsa -ioer -ojer ShortMsgData.bin
+```
+
+Decode WAVE Service Advertisement (WSA):
+
+```bash
+./converter-example -p SrvAdvMsg -iuper -ojer wsa.bin
 ```
 
 ---
@@ -105,14 +118,6 @@ Logical Link Control EtherType = 0x88DC
 EtherTypes: https://standards-oui.ieee.org/ethertype/eth.txt
 
 0x88DC = (WAVE) Short Message Protocol (WSM) 
-
-see comment in Wireshark dissector in packet-llc.c:
-
-	/* IEEE 1609.3 Ch 5.2.1
-	 * The LLC sublayer header consists solely of a 2-octet field
-	* that contains an EtherType that identifies the higher layer protocol...
-	* Check for 0x86DD too?
-	*/
 
 0x86DD = Internet Protocol Version 6 (IPV6)
 
